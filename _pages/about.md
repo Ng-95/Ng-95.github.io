@@ -30,7 +30,7 @@ Chengyuan Huang, Rong Wen, Shuai Jin, Qingzheng Hou, Yahua Li, Kaiken Li, Shize 
 
 - [Scaling LLM Agent Tool Access: The MCP Gateway](/files/mcp.pdf) <br/>
 MingXin Li, **Enge Song**, Yueshang Zuo, Xiaodong Liu, Rong Wen, Qiang Fu, Gianni Antichi, Jian He, Jing Tie, Zhou Shao, Xiaobo Xue, Xiong Xiao, Luyao Zhong, Shaokai Zhang, Jiangu Zhao, Jianyuan Lu, Shize Zhang, Xiaoqing Sun, Changgang Zheng, Zihao Fan, Haonan Li, Tian Pan, Xiaomin Wu, Yang Song, Xing Li, Biao Lyu, Meng Li, Haipeng Dai, Guihai Chen, Shunmin Zhu.<br/>
-**ATC'26 (to appear)**
+**ATC'26**
 
 - **A Tree-based Cloud Network Controller at Scale.** <br/>
 Biao Lyu, **Enge Song**, Tian Pan, Qiang Fu, Jianyuan Lu, Shize Zhang, Xiaoqing Sun, Lei Gao, Chenxiao Wang, Mi Peng, Chao Ma, Han Xiao, Yong Pan, Xiuheng Chen, Yandong Duan, Weisheng Wang, Jinpeng Long, Yanfeng Wang, Kunpeng Zhou, Pengyu Zhang, Yang Song, Zhigang Zong, Xing Li, Rong Wen, Guangwang Li, Peng Cheng, Jiming Chen, Shunmin Zhu.<br/>
