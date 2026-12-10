@@ -13,8 +13,8 @@ Conference Paper
 ======
 
 - **Revisiting Cloud-Scale Layer-4 Load Balancers.** <br/>
-Rong Wen, Enge Song, Donglin Lai, Tian Pan, Shuai Jin, Bengbeng Xue, Qingzheng Hou, Xiaoqiu Gao, Yahua Li, Zihao Fan, Xiaomin Wu, Zikang Chen, Zhigang Zong, Yang Song, Xing Li, Biao Lyu, Yang Xu, Shunmin Zhu.<br/>
-**NSDI'267 (to appear)** 
+Rong Wen, **Enge Song**, Donglin Lai, Tian Pan, Shuai Jin, Bengbeng Xue, Qingzheng Hou, Xiaoqiu Gao, Yahua Li, Zihao Fan, Xiaomin Wu, Zikang Chen, Zhigang Zong, Yang Song, Xing Li, Biao Lyu, Yang Xu, Shunmin Zhu.<br/>
+**NSDI'27 (to appear)** 
 
 - **A Decade Behind the Scenes: Evolving Layer-4 Load Balancers in Alibaba Cloud.** <br/>
 Chengyuan Huang, Rong Wen, Shuai Jin, Qingzheng Hou, Yahua Li, Kaiken Li, Shize Zhang, **Enge Song**, Bengbeng Xue, Donglin Lai, Jin Ke, Xiaoqing Sun, Jianyuan Lu, Yang Song, Xing Li, Zhigang Zong, Biao Lyu, Shunmin Zhu, Tian Pan, Xiaoliang Wang, Dehui Wei, Qingkai Meng, Peirui Cao, Keqiang He, Chen Tian, Guihai Chen.<br/>
@@ -183,6 +183,8 @@ Integration/Access of Cloud Services
 3. LuoShen: A Hyper-Converged Programmable Gateway for Multi-Tenant Multi-Service Edge Clouds.
 4. Sailfish: Accelerating Cloud-scale Multi-tenant Multi-service Gateways with Programmable Switches.
 5. CStar Gateway: Augmenting Public Cloud Infrastructure for Heterogeneous Network Function Virtualization.
+6. Scaling LLM Agent Tool Access: The MCP Gateway.
+7. Revisiting Cloud-Scale Layer-4 Load Balancers.
 
 Cloud Network Stability Enhancement
 ------
@@ -202,6 +204,7 @@ Architecture of Cloud Network Virtualization
 4. Augmenting Public Cloud Infrastructure for Heterogeneous Network Function Virtualization.
 5. QuarkTable: Building Compact Forwarding Tables for Programmable Switches on Public Clouds.
 6. Bifrost: Alibaba's Next-Generation VPC Network with High-Performance Multipath Reliable Transport.
+7. A Decade Behind the Scenes: Evolving Layer-4 Load Balancers in Alibaba Cloud.
 
 In-band Network Telemetry
 ------
